@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NBA Prop Results</title><style>
+:root{--bg:#0a0f1f;--panel:#121a33;--panel2:#18224a;--line:#26325f;--text:#e8ecff;--mute:#95a0cf;
+--green:#3ddc97;--red:#ff6b7d;--amber:#ffbf5e;--blue:#6ea8ff;}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 600px at 10% -10%,#1b2b6b55,transparent),var(--bg);
+color:var(--text);font-family:Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.35}
+.wrap{max-width:1280px;margin:0 auto;padding:28px 20px 60px}
+header h1{margin:0;font-size:30px;letter-spacing:.3px}
+header .sub{color:var(--mute);margin-top:6px}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 6px}
+.nav{display:flex;gap:8px;margin-bottom:14px}.nav a{color:var(--mute);text-decoration:none;padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+.nav a.on{color:var(--text);background:var(--panel2)}
+.rboxes{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.rbox{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 18px;min-width:200px}
+.rbox span{display:block;color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.8px}
+.rbox b{display:block;font-size:24px;margin:4px 0}.rbox em{color:var(--mute);font-size:13px;font-style:normal}
+.res{border-collapse:collapse;margin-top:14px;min-width:280px}.res th,.res td{padding:6px 18px 6px 0;text-align:left;border-bottom:1px solid var(--line)}
+.res th{color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.8px}.pos{color:#3ddc97}.neg{color:#ff7a8a}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 16px}
+.stat b{display:block;font-size:20px}.stat span{color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.8px}
+h2{margin:34px 0 4px;font-size:21px}.note{color:var(--mute);font-size:13px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(350px,1fr));gap:16px}
+.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);
+border-radius:16px;padding:16px 16px 14px;position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent)}
+.top{display:flex;gap:12px;align-items:center}
+.rank{flex:0 0 36px;height:36px;border-radius:50%;background:var(--accent);color:#06101f;font-weight:800;
+display:flex;align-items:center;justify-content:center}
+.who{flex:1;min-width:0}.who .name{font-weight:700;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.who .match{color:var(--mute);font-size:12.5px}
+.price{text-align:right;font-size:12.5px;color:var(--mute)}.price b{display:block;color:var(--text);font-size:16px}
+.bet{margin:12px 0 4px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.pill{background:var(--accent);color:#06101f;font-weight:800;padding:3px 10px;border-radius:999px;font-size:13px}
+.bet .big{font-size:22px;font-weight:800}
+.gauge-label{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin-top:10px}
+.gauge{position:relative;height:10px;background:#0c1330;border-radius:999px;margin-top:5px}
+.gauge .fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),#ffffff55)}
+.gauge .mark{position:absolute;top:-4px;width:2px;height:18px;background:var(--text);opacity:.85}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.m{background:#0d1531;border:1px solid var(--line);border-radius:10px;padding:7px 8px;text-align:center}
+.m b{display:block;font-size:15px}.m span{font-size:10.5px;color:var(--mute);text-transform:uppercase;letter-spacing:.6px}
+.pos{color:var(--green)}.neg{color:var(--red)}
+.spark{margin-top:12px}.spark svg{width:100%;height:auto;display:block}
+.spark .cap{display:flex;justify-content:space-between;color:var(--mute);font-size:11.5px;margin-top:2px}
+.bar.hit{fill:var(--green)}.bar.miss{fill:var(--red);opacity:.85}.bar.push{fill:var(--mute)}
+.chips{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:11.5px;padding:3px 9px;border-radius:999px;background:#0d1531;border:1px solid var(--line);color:var(--mute)}
+.chip.warn{border-color:var(--amber);color:var(--amber)}.chip.good{border-color:var(--green);color:var(--green)}
+.banner{background:#2a1f10;border:1px solid var(--amber);color:#ffd9a0;border-radius:12px;padding:12px 16px;margin:16px 0 0;font-size:13px}
+.empty{color:var(--mute);background:var(--panel);border:1px dashed var(--line);border-radius:12px;padding:18px}
+footer{margin-top:40px;color:var(--mute);font-size:12px;border-top:1px solid var(--line);padding-top:14px}
+</style></head>
+<body><div class="wrap"><nav class="nav"><a href="index.html">Today's picks</a><a class="on" href="results.html">Results</a></nav><header><h1>Results</h1>
+<div class="sub">Blue = higher-probability plays | Green = top-value plays</div></header>
+<div class="banner"><b>For information and entertainment only.</b> Not betting advice. Picks can and do lose, and past results do not guarantee future ones. If gambling is a problem for you or someone you know, call 1-800-GAMBLER.</div><h2>Yesterday (2026-12-07)</h2><div class="rboxes"><div class="rbox" style="border-top:3px solid #e8ecff"><span>Overall</span><b class="neg">-2.54 units</b><em>10-15 | 40% hit</em></div><div class="rbox" style="border-top:3px solid #6ea8ff"><span>Blue plays (higher probability)</span><b class="neg">-0.49 units</b><em>7-6 | 54% hit</em></div><div class="rbox" style="border-top:3px solid #3ddc97"><span>Green plays (top value)</span><b class="neg">-2.05 units</b><em>3-9 | 25% hit</em></div></div><h2>All time</h2><p class='note'>Every graded pick since tracking began, yesterday included. 1 unit per bet, graded against final box scores; voided bets (player did not play) are excluded. Only 25 graded bets so far, so these numbers are mostly noise.</p><div class="rboxes"><div class="rbox" style="border-top:3px solid #e8ecff"><span>Overall</span><b class="neg">-2.54 units</b><em>10-15 | 40% hit</em></div><div class="rbox" style="border-top:3px solid #6ea8ff"><span>Blue plays (higher probability)</span><b class="neg">-0.49 units</b><em>7-6 | 54% hit</em></div><div class="rbox" style="border-top:3px solid #3ddc97"><span>Green plays (top value)</span><b class="neg">-2.05 units</b><em>3-9 | 25% hit</em></div></div><h2>Day by day</h2><table class='res'><tr><th>Date</th><th>Overall</th><th>Blue</th><th>Green</th></tr><tr><td>2026-12-07</td><td>10-15 <span class="neg">-2.54u</span></td><td>7-6 <span class="neg">-0.49u</span></td><td>3-9 <span class="neg">-2.05u</span></td></tr></table>
+<footer>Results are for the plays posted on this site, graded automatically each day. This is analysis, not betting advice.</footer>
+</div></body></html>
