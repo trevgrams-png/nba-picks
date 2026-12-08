@@ -32,7 +32,10 @@ header .sub{color:var(--mute);margin-top:6px}
 .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .badge{font-size:13px;color:var(--green);border:1px solid var(--badge-bd);background:var(--badge-bg);border-radius:999px;padding:4px 12px}
 .chart{width:100%;max-width:720px;height:auto;display:block}.chart.small{max-width:250px}
-.tbls{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}.tbl h3{margin:6px 0 0;font-size:15px}.tbl .note{max-width:260px}
+.tbls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,560px),1fr));gap:26px 34px;align-items:start}
+.tbl.wide .note{max-width:none}.scroll{overflow-x:auto}.res small{color:var(--mute);font-weight:400}
+.res tr.thin td,.res td.thin{opacity:.6}
+.tbl.wide .res th,.tbl.wide .res td{white-space:nowrap;padding-right:11px;font-size:14px}.tbl.wide .res td:first-child{white-space:nowrap;min-width:84px}.tbl.wide .res{width:100%;margin-top:8px}.tbl h3{margin:6px 0 0;font-size:15px}.tbl .note{max-width:260px}
 .arch{list-style:none;padding:0;margin:18px 0}.arch li{padding:9px 0;border-bottom:1px solid var(--line)}.arch a{color:var(--text);text-decoration:none}.arch a:hover{text-decoration:underline}
 .nav{display:flex;gap:8px;margin-bottom:14px}.nav a{color:var(--mute);text-decoration:none;padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px}
 .nav a.on{color:var(--text);background:var(--panel2)}
@@ -45,7 +48,7 @@ header .sub{color:var(--mute);margin-top:6px}
 .stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 16px}
 .stat b{display:block;font-size:20px}.stat span{color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.8px}
 h2{margin:34px 0 4px;font-size:21px}.note{color:var(--mute);font-size:13px;margin:0 0 14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(350px,1fr));gap:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:16px}
 .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);
 border-radius:16px;padding:16px 16px 14px;position:relative;overflow:hidden}
 .card{transition:transform .15s ease,box-shadow .15s ease}
@@ -85,12 +88,26 @@ background:color-mix(in srgb,var(--tc) 14%,transparent);border:1px solid var(--t
 .banner{background:var(--banner-bg);border:1px solid var(--amber);color:var(--banner-tx);border-radius:12px;padding:12px 16px;margin:16px 0 0;font-size:13px}
 .empty{color:var(--mute);background:var(--panel);border:1px dashed var(--line);border-radius:12px;padding:18px}
 footer{margin-top:40px;color:var(--mute);font-size:12px;border-top:1px solid var(--line);padding-top:14px}
+@media (max-width:560px){
+.wrap{padding:16px 14px 44px}header h1{font-size:25px}header .sub{font-size:13.5px}
+.nav{gap:6px;flex-wrap:nowrap;overflow-x:auto;margin-bottom:12px}
+.nav a,.nav .theme{white-space:nowrap;padding:6px 11px;font-size:13px}
+.stats{gap:8px;flex-wrap:nowrap}.stat{padding:8px 10px;flex:1 1 0;min-width:0}
+.stat b{font-size:17px}.stat span{font-size:9.5px;letter-spacing:.3px;white-space:nowrap}
+.tabs{gap:6px;flex-wrap:nowrap;padding:8px 0 10px;margin-top:16px}
+.tabs button{font-size:13px;padding:7px 9px;white-space:nowrap;flex:1 1 auto}.tabs button small{margin-left:3px}
+.banner{font-size:12px;padding:10px 12px}h2{font-size:19px}
+.rboxes{gap:8px}.rbox{min-width:0;flex:1 1 140px;padding:10px 12px}.rbox b{font-size:20px}
+.gauge-label{flex-direction:column;gap:2px}
+.metrics{gap:6px}.m{padding:7px 3px}.m span{font-size:9px;letter-spacing:.2px;white-space:nowrap}
+}
+@media (max-width:430px){.tabs button small{display:none}.tabs button{padding:7px 6px}}
 </style></head>
 <body><div class="wrap">
-<nav class="nav"><a class="on" href="../index.html">Today&#x27;s picks</a><a class="" href="../results.html">Results</a><a class="" href="../archive.html">Archive</a><button class="theme" id="theme" title="Switch light or dark" aria-label="Switch light or dark theme">Light / dark</button></nav><script>(function(){var b=document.getElementById('theme');if(!b)return;
+<nav class="nav"><a class="on" href="../index.html">Today&#x27;s picks</a><a class="" href="../results.html">Results</a><a class="" href="../archive.html">Archive</a><button class="theme" id="theme" title="Switch light or dark" aria-label="Switch light or dark theme">Theme</button></nav><script>(function(){var b=document.getElementById('theme');if(!b)return;
 b.addEventListener('click',function(){var r=document.documentElement,n=r.getAttribute('data-theme')==='light'?'dark':'light';
 r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});})();</script><header><h1>NBA Prop Picks</h1><div class="sub">Tuesday, December 08, 2026 | rebounds, assists and points | ranked by expected value</div>
-<div class="stats"><div class="stat"><b>1,297</b><span>Lines scanned</span></div><div class="stat"><b>31</b><span>Players priced</span></div><div class="stat"><b>30</b><span>Plays shown</span></div></div><div class="upd">Updated Dec 08, 04:33 PM</div></header>
+<div class="stats"><div class="stat"><b>1,297</b><span>Lines scanned</span></div><div class="stat"><b>31</b><span>Players priced</span></div><div class="stat"><b>30</b><span>Plays shown</span></div></div><div class="upd">Updated Dec 08, 04:41 PM</div></header>
 <div class="banner"><b>For information and entertainment only.</b> Not betting advice. Picks can and do lose, and past results do not guarantee future ones. You must be of legal betting age where you live (21+ in most US states). If gambling is a problem for you or someone you know, call 1-800-GAMBLER.</div>
 <div class="tabs" id="tabs"><button data-t="top" class="on">Top picks <small>6</small></button><button data-t="PTS" class="">Points <small>10</small></button><button data-t="REB" class="">Rebounds <small>10</small></button><button data-t="AST" class="">Assists <small>10</small></button></div>
 <div class="panel" id="p-top"><h2>Green: top 3 value picks</h2><p class='note'>The bets where the model sees the biggest edge over the market (expected value). Often longer odds.</p><div class="grid">
