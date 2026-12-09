@@ -87,6 +87,27 @@ background:color-mix(in srgb,var(--tc) 14%,transparent);border:1px solid var(--t
 .chip.warn{border-color:var(--amber);color:var(--amber)}.chip.good{border-color:var(--green);color:var(--green)}
 .banner{background:var(--banner-bg);border:1px solid var(--amber);color:var(--banner-tx);border-radius:12px;padding:12px 16px;margin:16px 0 0;font-size:13px}
 .empty{color:var(--mute);background:var(--panel);border:1px dashed var(--line);border-radius:12px;padding:18px}
+.nogames,.stale{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px 24px;margin:18px 0}
+.nogames h2,.stale h2{margin:0 0 8px;font-size:22px}.nogames p,.stale p{color:var(--mute);margin:6px 0;max-width:560px}
+.nogames .acts,.stale .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.nogames .acts a,.stale .acts a{color:var(--text);text-decoration:none;border:1px solid var(--line2);border-radius:999px;padding:8px 16px;font-size:14px}
+.stale[hidden]{display:none}
+.court{display:block;width:100%;max-width:360px;height:auto;margin:20px 0 0}
+.court .fly,.court .held,.court .arm,.court .player,.court .net,.court .shadow,.court .swish{animation-duration:5s;animation-iteration-count:infinite;animation-timing-function:linear}
+.court .player{animation-name:bb-body}.court .arm{animation-name:bb-arm;transform-origin:76px 88px}
+.court .held{animation-name:bb-held}.court .fly{animation-name:bb-flyx;opacity:0}
+.court .fly>g{animation:bb-flyy 5s linear infinite}
+.court .net{animation-name:bb-net;transform-origin:253px 73px}
+.court .shadow{animation-name:bb-shadow;transform-origin:70px 161px}.court .swish{animation-name:bb-swish;opacity:0}
+@keyframes bb-body{0%{transform:translateY(0);animation-timing-function:ease-in-out}8%{transform:translateY(4px);animation-timing-function:ease-out}28%{transform:translateY(-26px)}36%{transform:translateY(-26px);animation-timing-function:ease-in}50%{transform:translateY(0)}53%{transform:translateY(3px)}56%,100%{transform:translateY(0)}}
+@keyframes bb-arm{0%{transform:rotate(35deg);animation-timing-function:ease-in-out}8%{transform:rotate(45deg);animation-timing-function:ease-out}33%{transform:rotate(-70deg)}36%{transform:rotate(-82deg)}58%{transform:rotate(-82deg);animation-timing-function:ease-in-out}72%,100%{transform:rotate(35deg)}}
+@keyframes bb-held{0%,34.9%{opacity:1}35%,99%{opacity:0}100%{opacity:1}}
+@keyframes bb-flyx{0%,34.9%{opacity:0;transform:translateX(0)}35%{opacity:1;transform:translateX(0)}55%{transform:translateX(167px)}94%{opacity:1;transform:translateX(167px)}100%{opacity:0;transform:translateX(167px)}}
+@keyframes bb-flyy{0%,35%{transform:translateY(0);animation-timing-function:ease-out}44%{transform:translateY(-30px);animation-timing-function:ease-in}55%{transform:translateY(38px);animation-timing-function:ease-in}66%{transform:translateY(116px);animation-timing-function:ease-out}72%{transform:translateY(92px);animation-timing-function:ease-in}78%{transform:translateY(116px);animation-timing-function:ease-out}82%{transform:translateY(106px);animation-timing-function:ease-in}86%,100%{transform:translateY(116px)}}
+@keyframes bb-net{0%,54%{transform:scale(1,1)}57%{transform:scale(1.12,1.35)}61%{transform:scale(.94,.9)}65%,100%{transform:scale(1,1)}}
+@keyframes bb-shadow{0%{transform:scale(1)}8%{transform:scale(1.05)}28%,36%{transform:scale(.7)}50%,100%{transform:scale(1)}}
+@keyframes bb-swish{0%,55%{opacity:0;transform:translateY(6px)}60%{opacity:1;transform:translateY(0)}78%{opacity:1}88%,100%{opacity:0;transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){.court *{animation:none!important}.court .fly{display:none}}
 footer{margin-top:40px;color:var(--mute);font-size:12px;border-top:1px solid var(--line);padding-top:14px}
 @media (max-width:560px){
 .wrap{padding:16px 14px 44px}header h1{font-size:25px}header .sub{font-size:13.5px}
