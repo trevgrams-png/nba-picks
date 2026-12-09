@@ -92,6 +92,10 @@ background:color-mix(in srgb,var(--tc) 14%,transparent);border:1px solid var(--t
 .nogames .acts,.stale .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .nogames .acts a,.stale .acts a{color:var(--text);text-decoration:none;border:1px solid var(--line2);border-radius:999px;padding:8px 16px;font-size:14px}
 .stale[hidden]{display:none}
+.scene{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;margin-top:20px}
+.scene .court{flex:1 1 250px;max-width:360px;margin:0}
+.ballglobe{width:124px;height:124px;flex:0 0 auto;filter:drop-shadow(0 6px 8px rgba(0,0,0,.28))}
+@media (max-width:560px){.ballglobe{width:104px;height:104px;margin:0 auto}}
 .court{display:block;width:100%;max-width:360px;height:auto;margin:20px 0 0}
 .court .fly,.court .held,.court .arm,.court .player,.court .net,.court .shadow,.court .swish{animation-duration:5s;animation-iteration-count:infinite;animation-timing-function:linear}
 .court .player{animation-name:bb-body}.court .arm{animation-name:bb-arm;transform-origin:76px 88px}
@@ -108,6 +112,29 @@ background:color-mix(in srgb,var(--tc) 14%,transparent);border:1px solid var(--t
 @keyframes bb-shadow{0%{transform:scale(1)}8%{transform:scale(1.05)}28%,36%{transform:scale(.7)}50%,100%{transform:scale(1)}}
 @keyframes bb-swish{0%,55%{opacity:0;transform:translateY(6px)}60%{opacity:1;transform:translateY(0)}78%{opacity:1}88%,100%{opacity:0;transform:translateY(-4px)}}
 @media (prefers-reduced-motion:reduce){.court *{animation:none!important}.court .fly{display:none}}
+.mybet{margin-left:auto;font:inherit;font-size:12.5px;color:var(--mute);background:transparent;border:1px solid var(--line2);border-radius:999px;padding:5px 12px;cursor:pointer;align-self:center}
+.mybet:hover{color:var(--text)}.mybet.on{color:var(--on-accent,#fff);background:var(--blue);border-color:var(--blue);font-weight:600}
+.card.mine{box-shadow:0 0 0 1.5px var(--blue)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 0}
+.filters button{font:inherit;font-size:13px;color:var(--mute);background:transparent;border:1px solid var(--line);border-radius:999px;padding:5px 13px;cursor:pointer}
+.filters button.on{color:var(--text);background:var(--panel2);border-color:var(--line2)}.filters .fnote{color:var(--mute);font-size:12.5px;margin-left:auto;text-transform:none;letter-spacing:0}
+.ystrip{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;text-decoration:none;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:14px 0 4px;font-size:14px}
+.ystrip b.pos{color:var(--green)}.ystrip b.neg{color:var(--red)}.ystrip em{color:var(--mute);font-style:normal}.ystrip em:last-child{margin-left:auto}
+.tipoff{color:var(--mute);font-size:14px;margin-top:10px}.tipoff b{color:var(--text)}
+.cal{display:flex;gap:6px;margin-top:10px;overflow-x:auto;padding-bottom:6px}
+.cal-days{display:grid;grid-template-rows:repeat(7,22px);gap:4px;margin-top:18px;font-size:11px;color:var(--mute);line-height:22px}
+.cal-weeks{display:flex;gap:4px}.cal-col{display:grid;grid-template-rows:14px repeat(7,22px);gap:4px}
+.cal-mo{font-size:10.5px;color:var(--mute);line-height:14px;white-space:nowrap}
+.cal-c{width:22px;height:22px;border-radius:5px;background:var(--panel2);border:1px solid var(--line)}.cal-c.f{background:transparent;border-color:transparent}
+.cal-c.z{background:color-mix(in srgb,var(--mute) 40%,var(--panel2))}
+.cal-c.p1{background:color-mix(in srgb,var(--green) 30%,var(--panel2))}.cal-c.p2{background:color-mix(in srgb,var(--green) 58%,var(--panel2))}.cal-c.p3{background:color-mix(in srgb,var(--green) 90%,var(--panel2))}
+.cal-c.n1{background:color-mix(in srgb,var(--red) 30%,var(--panel2))}.cal-c.n2{background:color-mix(in srgb,var(--red) 58%,var(--panel2))}.cal-c.n3{background:color-mix(in srgb,var(--red) 90%,var(--panel2))}
+.cal-legend{display:flex;align-items:center;gap:4px;color:var(--mute);font-size:12px;margin-top:8px}.cal-legend .cal-c{width:13px;height:13px}.cal-legend span{margin:0 4px}
+.money{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0 14px;color:var(--mute);font-size:14px}
+.money input{font:inherit;width:80px;color:var(--text);background:var(--panel);border:1px solid var(--line2);border-radius:8px;padding:5px 8px}
+.money button,.clearbets{font:inherit;font-size:13px;color:var(--text);background:var(--panel2);border:1px solid var(--line2);border-radius:999px;padding:6px 14px;cursor:pointer}
+.mybets{margin-top:26px}.mybets .clearbets{margin-top:12px}
+@media (max-width:560px){.filters .fnote{margin-left:0;flex-basis:100%}.mybet{padding:5px 10px}}
 footer{margin-top:40px;color:var(--mute);font-size:12px;border-top:1px solid var(--line);padding-top:14px}
 @media (max-width:560px){
 .wrap{padding:16px 14px 44px}header h1{font-size:25px}header .sub{font-size:13.5px}
