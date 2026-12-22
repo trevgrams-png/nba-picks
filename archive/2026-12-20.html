@@ -153,16 +153,16 @@ footer{margin-top:40px;color:var(--mute);font-size:12px;border-top:1px solid var
 
 .vers td:first-child{font-weight:700;color:var(--amber);white-space:nowrap}
 .vers td small{color:var(--mute)}
-</style></head>
+</style><style>/*res-css*/.res-badge{font-size:12px;font-weight:700;letter-spacing:.3px;padding:5px 10px;border-radius:8px;margin-bottom:10px;display:inline-block}.res-hit>.res-badge{background:rgba(61,220,151,.16);color:var(--green,#3ddc97)}.res-miss>.res-badge{background:rgba(255,107,125,.16);color:var(--red,#ff6b7d)}.res-void>.res-badge{background:rgba(150,160,200,.16);color:var(--mute,#95a0cf)}.card.res-hit{box-shadow:0 0 0 1.5px var(--green,#3ddc97)}.card.res-miss{box-shadow:0 0 0 1.5px var(--red,#ff6b7d);opacity:.9}.daysum{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 18px}.daysum span{border:1px solid var(--line,#26325f);border-radius:999px;padding:6px 14px;font-size:14px}.daysum b.pos{color:var(--green,#3ddc97)}.daysum b.neg{color:var(--red,#ff6b7d)}</style></head>
 <body><div class="wrap">
 <nav class="nav"><a class="on" href="../index.html">Today&#x27;s picks</a><a class="" href="../results.html">Results</a><a class="" href="../archive.html">Archive</a><button class="theme" id="theme" title="Switch light or dark" aria-label="Switch light or dark theme">Theme</button></nav><script>(function(){var b=document.getElementById('theme');if(!b)return;
 b.addEventListener('click',function(){var r=document.documentElement,n=r.getAttribute('data-theme')==='light'?'dark':'light';
 r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});})();</script><header><h1>NBA Prop Picks</h1><div class="pk"><div class="sub">Sunday, December 20, 2026 | rebounds, assists and points | ranked by expected value</div>
-<div class="stats"><div class="stat"><b>453</b><span>Lines scanned</span></div><div class="stat"><b>115</b><span>Players priced</span></div><div class="stat"><b>30</b><span>Plays shown</span></div></div><div class="upd">Updated Dec 20, 03:18 PM</div></div></header>
+<div class="stats"><div class="stat"><b>453</b><span>Lines scanned</span></div><div class="stat"><b>115</b><span>Players priced</span></div><div class="stat"><b>30</b><span>Plays shown</span></div></div><div class="upd">Updated Dec 20, 03:18 PM</div></div></header><div class="daysum"><span>How these picks did:</span><span>Overall <b>15-15</b> <b class="neg">-1.16u</b></span><span>Blue <b>6-12</b> <b class="neg">-7.91u</b></span><span>Green <b>9-3</b> <b class="pos">+6.75u</b></span></div>
 <div class="pk"><div class="banner"><b>For information and entertainment only.</b> Not betting advice. Picks can and do lose, and past results do not guarantee future ones. You must be of legal betting age where you live (21+ in most US states). If gambling is a problem for you or someone you know, call 1-800-GAMBLER.</div>
 <div class="tabs" id="tabs"><button data-t="top" class="on">Top picks <small>6</small></button><button data-t="PTS" class="">Points <small>10</small></button><button data-t="REB" class="">Rebounds <small>10</small></button><button data-t="AST" class="">Assists <small>10</small></button></div><div class="filters" id="filters"><button class="on" data-f="all">All</button><button data-f="OVER">Overs</button><button data-f="UNDER">Unders</button><button data-f="fav">Favorites</button><span class="fnote">Tap "+ I bet this" on a card to track your own bets on the Results page.</span></div>
 <div class="panel" id="p-top"><h2>Green: top 3 value picks</h2><p class='note'>The bets where the model sees the biggest edge over the market (expected value). Often longer odds.</p><div class="grid">
-<div class="card" data-stat="AST" data-side="UNDER" data-odds="-105" data-pick="2026-12-20|Dejounte Murray|AST|4.5|UNDER" style="--accent:var(--green)">
+<div class="card res-miss" data-stat="AST" data-side="UNDER" data-odds="-105" data-pick="2026-12-20|Dejounte Murray|AST|4.5|UNDER" style="--accent:var(--green)"><div class="res-badge">&#10007; MISSED &middot; actual 5</div>
   <div class="top">
     <div class="rank">1</div>
     <div class="ava" style="--tc:#E56020">DM</div>
@@ -187,7 +187,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">10-game UNDER streak vs this line</span><span class="chip warn">LARGE edge - check injury/lineup news before trusting</span></div>
 </div>
-<div class="card" data-stat="AST" data-side="UNDER" data-odds="-103" data-pick="2026-12-20|Kobe Sanders|AST|2.5|UNDER" style="--accent:var(--green)">
+<div class="card res-hit" data-stat="AST" data-side="UNDER" data-odds="-103" data-pick="2026-12-20|Kobe Sanders|AST|2.5|UNDER" style="--accent:var(--green)"><div class="res-badge">&#10003; HIT &middot; actual 2</div>
   <div class="top">
     <div class="rank">2</div>
     <div class="ava" style="--tc:#E0364F">KS</div>
@@ -212,7 +212,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">12-game UNDER streak vs this line</span><span class="chip warn">LARGE edge - check injury/lineup news before trusting</span></div>
 </div>
-<div class="card" data-stat="PTS" data-side="UNDER" data-odds="-106" data-pick="2026-12-20|Max Strus|PTS|10.5|UNDER" style="--accent:var(--green)">
+<div class="card res-miss" data-stat="PTS" data-side="UNDER" data-odds="-106" data-pick="2026-12-20|Max Strus|PTS|10.5|UNDER" style="--accent:var(--green)"><div class="res-badge">&#10007; MISSED &middot; actual 25</div>
   <div class="top">
     <div class="rank">3</div>
     <div class="ava" style="--tc:#E0364F">MS</div>
@@ -237,7 +237,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">7-game UNDER streak vs this line</span><span class="chip warn">LARGE edge - check injury/lineup news before trusting</span></div>
 </div></div><h2>Blue: top 3 likely picks</h2><p class='note'>The best-value bets the model rates at 65% or better to hit. Shorter odds.</p><div class="grid">
-<div class="card" data-stat="PTS" data-side="UNDER" data-odds="-117" data-pick="2026-12-20|Andrew Nembhard|PTS|13.5|UNDER" style="--accent:var(--blue)">
+<div class="card res-miss" data-stat="PTS" data-side="UNDER" data-odds="-117" data-pick="2026-12-20|Andrew Nembhard|PTS|13.5|UNDER" style="--accent:var(--blue)"><div class="res-badge">&#10007; MISSED &middot; actual 21</div>
   <div class="top">
     <div class="rank">1</div>
     <div class="ava" style="--tc:#FDBB30">AN</div>
@@ -262,7 +262,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">8-game UNDER streak vs this line</span><span class="chip warn">LARGE edge - check injury/lineup news before trusting</span></div>
 </div>
-<div class="card" data-stat="PTS" data-side="OVER" data-odds="-111" data-pick="2026-12-20|Ryan Conwell|PTS|7.5|OVER" style="--accent:var(--blue)">
+<div class="card res-miss" data-stat="PTS" data-side="OVER" data-odds="-111" data-pick="2026-12-20|Ryan Conwell|PTS|7.5|OVER" style="--accent:var(--blue)"><div class="res-badge">&#10007; MISSED &middot; actual 3</div>
   <div class="top">
     <div class="rank">2</div>
     <div class="ava" style="--tc:#F9573A">RC</div>
@@ -287,7 +287,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">7-game OVER streak vs this line</span><span class="chip">blowout garbage time adds minutes x1.03</span><span class="chip warn">LARGE edge - check injury/lineup news before trusting</span></div>
 </div>
-<div class="card" data-stat="PTS" data-side="OVER" data-odds="-110" data-pick="2026-12-20|Maxime Raynaud|PTS|6.5|OVER" style="--accent:var(--blue)">
+<div class="card res-miss" data-stat="PTS" data-side="OVER" data-odds="-110" data-pick="2026-12-20|Maxime Raynaud|PTS|6.5|OVER" style="--accent:var(--blue)"><div class="res-badge">&#10007; MISSED &middot; actual 4</div>
   <div class="top">
     <div class="rank">3</div>
     <div class="ava" style="--tc:#9B72E0">MR</div>
@@ -312,7 +312,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip">blowout garbage time adds minutes x1.01</span><span class="chip">minutes trending down</span><span class="chip warn">LARGE edge - check injury/lineup news before trusting</span><span class="chip">only one book offers this line</span></div>
 </div></div></div><div class="panel" id="p-PTS"><h2>Points: green, best value</h2><p class='note'>The 5 points lines with the biggest edge over the market, standard and alternate, one per player. Often longer odds.</p><div class="grid">
-<div class="card" data-stat="PTS" data-side="UNDER" data-odds="-106" data-pick="2026-12-20|Max Strus|PTS|10.5|UNDER" style="--accent:var(--green)">
+<div class="card res-miss" data-stat="PTS" data-side="UNDER" data-odds="-106" data-pick="2026-12-20|Max Strus|PTS|10.5|UNDER" style="--accent:var(--green)"><div class="res-badge">&#10007; MISSED &middot; actual 25</div>
   <div class="top">
     <div class="rank">1</div>
     <div class="ava" style="--tc:#E0364F">MS</div>
@@ -337,7 +337,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">7-game UNDER streak vs this line</span><span class="chip warn">LARGE edge - check injury/lineup news before trusting</span></div>
 </div>
-<div class="card" data-stat="PTS" data-side="UNDER" data-odds="-117" data-pick="2026-12-20|Andrew Nembhard|PTS|13.5|UNDER" style="--accent:var(--green)">
+<div class="card res-miss" data-stat="PTS" data-side="UNDER" data-odds="-117" data-pick="2026-12-20|Andrew Nembhard|PTS|13.5|UNDER" style="--accent:var(--green)"><div class="res-badge">&#10007; MISSED &middot; actual 21</div>
   <div class="top">
     <div class="rank">2</div>
     <div class="ava" style="--tc:#FDBB30">AN</div>
@@ -362,7 +362,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">8-game UNDER streak vs this line</span><span class="chip warn">LARGE edge - check injury/lineup news before trusting</span></div>
 </div>
-<div class="card" data-stat="PTS" data-side="OVER" data-odds="-111" data-pick="2026-12-20|Ryan Conwell|PTS|7.5|OVER" style="--accent:var(--green)">
+<div class="card res-miss" data-stat="PTS" data-side="OVER" data-odds="-111" data-pick="2026-12-20|Ryan Conwell|PTS|7.5|OVER" style="--accent:var(--green)"><div class="res-badge">&#10007; MISSED &middot; actual 3</div>
   <div class="top">
     <div class="rank">3</div>
     <div class="ava" style="--tc:#F9573A">RC</div>
@@ -387,7 +387,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">7-game OVER streak vs this line</span><span class="chip">blowout garbage time adds minutes x1.03</span><span class="chip warn">LARGE edge - check injury/lineup news before trusting</span></div>
 </div>
-<div class="card" data-stat="PTS" data-side="OVER" data-odds="-110" data-pick="2026-12-20|Maxime Raynaud|PTS|6.5|OVER" style="--accent:var(--green)">
+<div class="card res-miss" data-stat="PTS" data-side="OVER" data-odds="-110" data-pick="2026-12-20|Maxime Raynaud|PTS|6.5|OVER" style="--accent:var(--green)"><div class="res-badge">&#10007; MISSED &middot; actual 4</div>
   <div class="top">
     <div class="rank">4</div>
     <div class="ava" style="--tc:#9B72E0">MR</div>
@@ -412,7 +412,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip">blowout garbage time adds minutes x1.01</span><span class="chip">minutes trending down</span><span class="chip warn">LARGE edge - check injury/lineup news before trusting</span><span class="chip">only one book offers this line</span></div>
 </div>
-<div class="card" data-stat="PTS" data-side="UNDER" data-odds="-125" data-pick="2026-12-20|Kobe Sanders|PTS|11.5|UNDER" style="--accent:var(--green)">
+<div class="card res-hit" data-stat="PTS" data-side="UNDER" data-odds="-125" data-pick="2026-12-20|Kobe Sanders|PTS|11.5|UNDER" style="--accent:var(--green)"><div class="res-badge">&#10003; HIT &middot; actual 9</div>
   <div class="top">
     <div class="rank">5</div>
     <div class="ava" style="--tc:#E0364F">KS</div>
@@ -437,7 +437,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">18-game UNDER streak vs this line</span><span class="chip warn">LARGE edge - check injury/lineup news before trusting</span></div>
 </div></div><h2>Points: blue, most likely</h2><p class='note'>The 5 best-value points lines the model rates at 65% or better to hit.</p><div class="grid">
-<div class="card" data-stat="PTS" data-side="UNDER" data-odds="-121" data-pick="2026-12-20|Dejounte Murray|PTS|14.5|UNDER" style="--accent:var(--blue)">
+<div class="card res-miss" data-stat="PTS" data-side="UNDER" data-odds="-121" data-pick="2026-12-20|Dejounte Murray|PTS|14.5|UNDER" style="--accent:var(--blue)"><div class="res-badge">&#10007; MISSED &middot; actual 15</div>
   <div class="top">
     <div class="rank">1</div>
     <div class="ava" style="--tc:#E56020">DM</div>
@@ -462,7 +462,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">9-game UNDER streak vs this line</span><span class="chip warn">LARGE edge - check injury/lineup news before trusting</span></div>
 </div>
-<div class="card" data-stat="PTS" data-side="OVER" data-odds="-122" data-pick="2026-12-20|Jaren Jackson Jr.|PTS|11.5|OVER" style="--accent:var(--blue)">
+<div class="card res-miss" data-stat="PTS" data-side="OVER" data-odds="-122" data-pick="2026-12-20|Jaren Jackson Jr.|PTS|11.5|OVER" style="--accent:var(--blue)"><div class="res-badge">&#10007; MISSED &middot; actual 10</div>
   <div class="top">
     <div class="rank">2</div>
     <div class="ava" style="--tc:#8F72E0">JJ</div>
@@ -487,7 +487,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">3-game OVER streak vs this line</span><span class="chip">minutes trending down</span><span class="chip warn">LARGE edge - check injury/lineup news before trusting</span></div>
 </div>
-<div class="card" data-stat="PTS" data-side="OVER" data-odds="-225" data-pick="2026-12-20|Maxime Raynaud|PTS|4.5|OVER" style="--accent:var(--blue)">
+<div class="card res-miss" data-stat="PTS" data-side="OVER" data-odds="-225" data-pick="2026-12-20|Maxime Raynaud|PTS|4.5|OVER" style="--accent:var(--blue)"><div class="res-badge">&#10007; MISSED &middot; actual 4</div>
   <div class="top">
     <div class="rank">3</div>
     <div class="ava" style="--tc:#9B72E0">MR</div>
@@ -512,7 +512,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">4-game OVER streak vs this line</span><span class="chip">blowout garbage time adds minutes x1.01</span><span class="chip">minutes trending down</span><span class="chip">one-sided/alternate line: edge is measured against the price, vig included</span><span class="chip">only one book offers this line</span></div>
 </div>
-<div class="card" data-stat="PTS" data-side="UNDER" data-odds="100" data-pick="2026-12-20|Andrew Nembhard|PTS|12.5|UNDER" style="--accent:var(--blue)">
+<div class="card res-miss" data-stat="PTS" data-side="UNDER" data-odds="100" data-pick="2026-12-20|Andrew Nembhard|PTS|12.5|UNDER" style="--accent:var(--blue)"><div class="res-badge">&#10007; MISSED &middot; actual 21</div>
   <div class="top">
     <div class="rank">4</div>
     <div class="ava" style="--tc:#FDBB30">AN</div>
@@ -537,7 +537,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">8-game UNDER streak vs this line</span><span class="chip warn">LARGE edge - check injury/lineup news before trusting</span><span class="chip">only one book offers this line</span><span class="chip">relaxed blue: 63% hit chance (list topped up)</span></div>
 </div>
-<div class="card" data-stat="PTS" data-side="UNDER" data-odds="100" data-pick="2026-12-20|Kobe Sanders|PTS|9.5|UNDER" style="--accent:var(--blue)">
+<div class="card res-hit" data-stat="PTS" data-side="UNDER" data-odds="100" data-pick="2026-12-20|Kobe Sanders|PTS|9.5|UNDER" style="--accent:var(--blue)"><div class="res-badge">&#10003; HIT &middot; actual 9</div>
   <div class="top">
     <div class="rank">5</div>
     <div class="ava" style="--tc:#E0364F">KS</div>
@@ -562,7 +562,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">18-game UNDER streak vs this line</span><span class="chip">only one book offers this line</span><span class="chip">relaxed blue: 61% hit chance (list topped up)</span></div>
 </div></div></div><div class="panel" id="p-REB"><h2>Rebounds: green, best value</h2><p class='note'>The 5 rebounds lines with the biggest edge over the market, standard and alternate, one per player. Often longer odds.</p><div class="grid">
-<div class="card" data-stat="REB" data-side="UNDER" data-odds="-113" data-pick="2026-12-20|Pascal Siakam|REB|5.5|UNDER" style="--accent:var(--green)">
+<div class="card res-hit" data-stat="REB" data-side="UNDER" data-odds="-113" data-pick="2026-12-20|Pascal Siakam|REB|5.5|UNDER" style="--accent:var(--green)"><div class="res-badge">&#10003; HIT &middot; actual 5</div>
   <div class="top">
     <div class="rank">1</div>
     <div class="ava" style="--tc:#FDBB30">PS</div>
@@ -587,7 +587,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">3-game UNDER streak vs this line</span></div>
 </div>
-<div class="card" data-stat="REB" data-side="UNDER" data-odds="132" data-pick="2026-12-20|Jared McCain|REB|2.5|UNDER" style="--accent:var(--green)">
+<div class="card res-hit" data-stat="REB" data-side="UNDER" data-odds="132" data-pick="2026-12-20|Jared McCain|REB|2.5|UNDER" style="--accent:var(--green)"><div class="res-badge">&#10003; HIT &middot; actual 2</div>
   <div class="top">
     <div class="rank">2</div>
     <div class="ava" style="--tc:#3AA0E8">JM</div>
@@ -612,7 +612,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">4-game UNDER streak vs this line</span><span class="chip">close game adds minutes x1.03</span><span class="chip">standings stakes raise starter minutes +1.6%</span></div>
 </div>
-<div class="card" data-stat="REB" data-side="UNDER" data-odds="-115" data-pick="2026-12-20|Daniss Jenkins|REB|3.5|UNDER" style="--accent:var(--green)">
+<div class="card res-hit" data-stat="REB" data-side="UNDER" data-odds="-115" data-pick="2026-12-20|Daniss Jenkins|REB|3.5|UNDER" style="--accent:var(--green)"><div class="res-badge">&#10003; HIT &middot; actual 1</div>
   <div class="top">
     <div class="rank">3</div>
     <div class="ava" style="--tc:#E0364F">DJ</div>
@@ -637,7 +637,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip">blowout risk trims minutes x0.99</span><span class="chip">standings stakes raise starter minutes +0.8%</span></div>
 </div>
-<div class="card" data-stat="REB" data-side="OVER" data-odds="162" data-pick="2026-12-20|Klay Thompson|REB|2.5|OVER" style="--accent:var(--green)">
+<div class="card res-miss" data-stat="REB" data-side="OVER" data-odds="162" data-pick="2026-12-20|Klay Thompson|REB|2.5|OVER" style="--accent:var(--green)"><div class="res-badge">&#10007; MISSED &middot; actual 2</div>
   <div class="top">
     <div class="rank">4</div>
     <div class="ava" style="--tc:#F9573A">KT</div>
@@ -662,7 +662,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip">blowout garbage time adds minutes x1.01</span><span class="chip">only one book offers this line</span></div>
 </div>
-<div class="card" data-stat="REB" data-side="UNDER" data-odds="-177" data-pick="2026-12-20|Jerami Grant|REB|2.5|UNDER" style="--accent:var(--green)">
+<div class="card res-hit" data-stat="REB" data-side="UNDER" data-odds="-177" data-pick="2026-12-20|Jerami Grant|REB|2.5|UNDER" style="--accent:var(--green)"><div class="res-badge">&#10003; HIT &middot; actual 2</div>
   <div class="top">
     <div class="rank">5</div>
     <div class="ava" style="--tc:#7FA6D6">JG</div>
@@ -687,7 +687,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"></div>
 </div></div><h2>Rebounds: blue, most likely</h2><p class='note'>The 5 best-value rebounds lines the model rates at 65% or better to hit.</p><div class="grid">
-<div class="card" data-stat="REB" data-side="UNDER" data-odds="-160" data-pick="2026-12-20|Jared McCain|REB|3.5|UNDER" style="--accent:var(--blue)">
+<div class="card res-hit" data-stat="REB" data-side="UNDER" data-odds="-160" data-pick="2026-12-20|Jared McCain|REB|3.5|UNDER" style="--accent:var(--blue)"><div class="res-badge">&#10003; HIT &middot; actual 2</div>
   <div class="top">
     <div class="rank">1</div>
     <div class="ava" style="--tc:#3AA0E8">JM</div>
@@ -712,7 +712,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">7-game UNDER streak vs this line</span><span class="chip">close game adds minutes x1.03</span><span class="chip">standings stakes raise starter minutes +1.6%</span></div>
 </div>
-<div class="card" data-stat="REB" data-side="UNDER" data-odds="-162" data-pick="2026-12-20|Devin Vassell|REB|4.5|UNDER" style="--accent:var(--blue)">
+<div class="card res-miss" data-stat="REB" data-side="UNDER" data-odds="-162" data-pick="2026-12-20|Devin Vassell|REB|4.5|UNDER" style="--accent:var(--blue)"><div class="res-badge">&#10007; MISSED &middot; actual 6</div>
   <div class="top">
     <div class="rank">2</div>
     <div class="ava" style="--tc:#C4CED4">DV</div>
@@ -737,7 +737,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">3-game UNDER streak vs this line</span><span class="chip">blowout risk trims minutes x0.97</span><span class="chip">standings stakes lower starter minutes -0.6%</span><span class="chip">only one book offers this line</span></div>
 </div>
-<div class="card" data-stat="REB" data-side="OVER" data-odds="-145" data-pick="2026-12-20|Maxime Raynaud|REB|4.5|OVER" style="--accent:var(--blue)">
+<div class="card res-miss" data-stat="REB" data-side="OVER" data-odds="-145" data-pick="2026-12-20|Maxime Raynaud|REB|4.5|OVER" style="--accent:var(--blue)"><div class="res-badge">&#10007; MISSED &middot; actual 4</div>
   <div class="top">
     <div class="rank">3</div>
     <div class="ava" style="--tc:#9B72E0">MR</div>
@@ -762,7 +762,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip">blowout garbage time adds minutes x1.01</span><span class="chip">minutes trending down</span><span class="chip">only one book offers this line</span></div>
 </div>
-<div class="card" data-stat="REB" data-side="OVER" data-odds="-145" data-pick="2026-12-20|Jaylen Wells|REB|2.5|OVER" style="--accent:var(--blue)">
+<div class="card res-hit" data-stat="REB" data-side="OVER" data-odds="-145" data-pick="2026-12-20|Jaylen Wells|REB|2.5|OVER" style="--accent:var(--blue)"><div class="res-badge">&#10003; HIT &middot; actual 5</div>
   <div class="top">
     <div class="rank">4</div>
     <div class="ava" style="--tc:#7FA6D6">JW</div>
@@ -787,7 +787,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"></div>
 </div>
-<div class="card" data-stat="REB" data-side="UNDER" data-odds="-146" data-pick="2026-12-20|Keyonte George|REB|3.5|UNDER" style="--accent:var(--blue)">
+<div class="card res-miss" data-stat="REB" data-side="UNDER" data-odds="-146" data-pick="2026-12-20|Keyonte George|REB|3.5|UNDER" style="--accent:var(--blue)"><div class="res-badge">&#10007; MISSED &middot; actual 6</div>
   <div class="top">
     <div class="rank">5</div>
     <div class="ava" style="--tc:#8F72E0">KG</div>
@@ -812,7 +812,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">4-game UNDER streak vs this line</span><span class="chip">standings stakes lower starter minutes -2.0%</span></div>
 </div></div></div><div class="panel" id="p-AST"><h2>Assists: green, best value</h2><p class='note'>The 5 assists lines with the biggest edge over the market, standard and alternate, one per player. Often longer odds.</p><div class="grid">
-<div class="card" data-stat="AST" data-side="UNDER" data-odds="-105" data-pick="2026-12-20|Dejounte Murray|AST|4.5|UNDER" style="--accent:var(--green)">
+<div class="card res-miss" data-stat="AST" data-side="UNDER" data-odds="-105" data-pick="2026-12-20|Dejounte Murray|AST|4.5|UNDER" style="--accent:var(--green)"><div class="res-badge">&#10007; MISSED &middot; actual 5</div>
   <div class="top">
     <div class="rank">1</div>
     <div class="ava" style="--tc:#E56020">DM</div>
@@ -837,7 +837,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">10-game UNDER streak vs this line</span><span class="chip warn">LARGE edge - check injury/lineup news before trusting</span></div>
 </div>
-<div class="card" data-stat="AST" data-side="UNDER" data-odds="-103" data-pick="2026-12-20|Kobe Sanders|AST|2.5|UNDER" style="--accent:var(--green)">
+<div class="card res-hit" data-stat="AST" data-side="UNDER" data-odds="-103" data-pick="2026-12-20|Kobe Sanders|AST|2.5|UNDER" style="--accent:var(--green)"><div class="res-badge">&#10003; HIT &middot; actual 2</div>
   <div class="top">
     <div class="rank">2</div>
     <div class="ava" style="--tc:#E0364F">KS</div>
@@ -862,7 +862,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">12-game UNDER streak vs this line</span><span class="chip warn">LARGE edge - check injury/lineup news before trusting</span></div>
 </div>
-<div class="card" data-stat="AST" data-side="OVER" data-odds="158" data-pick="2026-12-20|Tari Eason|AST|1.5|OVER" style="--accent:var(--green)">
+<div class="card res-hit" data-stat="AST" data-side="OVER" data-odds="158" data-pick="2026-12-20|Tari Eason|AST|1.5|OVER" style="--accent:var(--green)"><div class="res-badge">&#10003; HIT &middot; actual 2</div>
   <div class="top">
     <div class="rank">3</div>
     <div class="ava" style="--tc:#E0364F">TE</div>
@@ -887,7 +887,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">3-game OVER streak vs this line</span></div>
 </div>
-<div class="card" data-stat="AST" data-side="OVER" data-odds="146" data-pick="2026-12-20|Jaren Jackson Jr.|AST|1.5|OVER" style="--accent:var(--green)">
+<div class="card res-hit" data-stat="AST" data-side="OVER" data-odds="146" data-pick="2026-12-20|Jaren Jackson Jr.|AST|1.5|OVER" style="--accent:var(--green)"><div class="res-badge">&#10003; HIT &middot; actual 2</div>
   <div class="top">
     <div class="rank">4</div>
     <div class="ava" style="--tc:#8F72E0">JJ</div>
@@ -912,7 +912,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip">minutes trending down</span></div>
 </div>
-<div class="card" data-stat="AST" data-side="OVER" data-odds="130" data-pick="2026-12-20|Brayden Burries|AST|3.5|OVER" style="--accent:var(--green)">
+<div class="card res-hit" data-stat="AST" data-side="OVER" data-odds="130" data-pick="2026-12-20|Brayden Burries|AST|3.5|OVER" style="--accent:var(--green)"><div class="res-badge">&#10003; HIT &middot; actual 4</div>
   <div class="top">
     <div class="rank">5</div>
     <div class="ava" style="--tc:#2FB36B">BB</div>
@@ -937,7 +937,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">4-game OVER streak vs this line</span></div>
 </div></div><h2>Assists: blue, most likely</h2><p class='note'>The 5 best-value assists lines the model rates at 65% or better to hit.</p><div class="grid">
-<div class="card" data-stat="AST" data-side="UNDER" data-odds="-145" data-pick="2026-12-20|Max Strus|AST|3.5|UNDER" style="--accent:var(--blue)">
+<div class="card res-hit" data-stat="AST" data-side="UNDER" data-odds="-145" data-pick="2026-12-20|Max Strus|AST|3.5|UNDER" style="--accent:var(--blue)"><div class="res-badge">&#10003; HIT &middot; actual 2</div>
   <div class="top">
     <div class="rank">1</div>
     <div class="ava" style="--tc:#E0364F">MS</div>
@@ -962,7 +962,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">4-game UNDER streak vs this line</span></div>
 </div>
-<div class="card" data-stat="AST" data-side="OVER" data-odds="-145" data-pick="2026-12-20|Fred VanVleet|AST|4.5|OVER" style="--accent:var(--blue)">
+<div class="card res-miss" data-stat="AST" data-side="OVER" data-odds="-145" data-pick="2026-12-20|Fred VanVleet|AST|4.5|OVER" style="--accent:var(--blue)"><div class="res-badge">&#10007; MISSED &middot; actual 3</div>
   <div class="top">
     <div class="rank">2</div>
     <div class="ava" style="--tc:#E0364F">FV</div>
@@ -987,7 +987,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">6-game OVER streak vs this line</span></div>
 </div>
-<div class="card" data-stat="AST" data-side="UNDER" data-odds="-160" data-pick="2026-12-20|Isaiah Hartenstein|AST|4.5|UNDER" style="--accent:var(--blue)">
+<div class="card res-hit" data-stat="AST" data-side="UNDER" data-odds="-160" data-pick="2026-12-20|Isaiah Hartenstein|AST|4.5|UNDER" style="--accent:var(--blue)"><div class="res-badge">&#10003; HIT &middot; actual 3</div>
   <div class="top">
     <div class="rank">3</div>
     <div class="ava" style="--tc:#3AA0E8">IH</div>
@@ -1012,7 +1012,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip good">6-game UNDER streak vs this line</span><span class="chip">close game adds minutes x1.02</span></div>
 </div>
-<div class="card" data-stat="AST" data-side="UNDER" data-odds="-244" data-pick="2026-12-20|Zach Edey|AST|1.5|UNDER" style="--accent:var(--blue)">
+<div class="card res-miss" data-stat="AST" data-side="UNDER" data-odds="-244" data-pick="2026-12-20|Zach Edey|AST|1.5|UNDER" style="--accent:var(--blue)"><div class="res-badge">&#10007; MISSED &middot; actual 3</div>
   <div class="top">
     <div class="rank">4</div>
     <div class="ava" style="--tc:#7FA6D6">ZE</div>
@@ -1037,7 +1037,7 @@ r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
     <div class="cap"><span>white dashes = line</span><span>amber dots = projection</span></div></div>
   <div class="chips"><span class="chip">only one book offers this line</span></div>
 </div>
-<div class="card" data-stat="AST" data-side="OVER" data-odds="-215" data-pick="2026-12-20|Sam Merrill|AST|1.5|OVER" style="--accent:var(--blue)">
+<div class="card res-hit" data-stat="AST" data-side="OVER" data-odds="-215" data-pick="2026-12-20|Sam Merrill|AST|1.5|OVER" style="--accent:var(--blue)"><div class="res-badge">&#10003; HIT &middot; actual 4</div>
   <div class="top">
     <div class="rank">5</div>
     <div class="ava" style="--tc:#D6406B">SM</div>
